@@ -33,7 +33,7 @@ The site runs on it. Playlist metadata, Arweave gateway resolution, embedded pla
 
 ## The Directory
 
-A large researched list of tracks pulled from the older music NFT platforms. It is a project of its own and gets its own write-up. The full story is on the [Explore page](https://listen.arweave.net/#/explore/the-directory).
+A large researched list of tracks pulled from the older music NFT platforms. It is a project of its own and gets its own write-up: [The Directory →](../../curate/the-directory/README.md). The full story is also on the [Explore page](https://listen.arweave.net/#/explore/the-directory).
 
 ## UI Redesign
 

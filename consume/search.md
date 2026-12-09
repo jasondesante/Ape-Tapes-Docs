@@ -31,3 +31,17 @@ When set to Ethereum Testnet, you can similarly search any wallet or contract ad
 For Arweave, you can switch the chain setting to Arweave and search using transaction IDs (tx\_ids). This enables you to find specific uploads, including **audio** files, **metadata** files, or **playlists**. If you are interested in searching Arweave tags, the Arweave Feed page is available.&#x20;
 
 On the Arweave Feed page you can search for audio files and playlists using specific tags, providing a more targeted search option than just using tx\_ids.
+
+## Directory Searching
+
+The **Directory+** scope searches inside [The Directory](../curate/the-directory/README.md) itself - the researched index of tracks, artists, playlists, and genres - all in one query, merged into a single relevance order.
+
+Type anything: a track title, an artist, a playlist name. Fuzzy matching is built in, so "Damselfly" finds "Damsel Fly", and searching a track title will also surface the playlists that contain it - a playlist doesn't have to be named after a song for the song to find it. What each result matched, and how strongly, is shown right on the result.
+
+Directory+ also recognizes the things the other scopes look for, across all of your selected chains:
+
+* **Wallet and contract addresses** (0x... addresses) get looked up on-chain - contracts report their token supply, wallets report what they hold.
+* **ENS names** resolve like they do on the Ethereum scope.
+* **Arweave tx\_ids** get recognized and pulled up directly.
+
+The reason this all loads instantly: the directories are published as files your browser queries a few kilobytes at a time. The whole story is in [Querying The Directory →](../create/build-your-vision/querying-the-directory/README.md).

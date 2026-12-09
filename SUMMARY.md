@@ -23,6 +23,7 @@
   * [The Featured Page](consume/discover/the-featured-page.md)
   * [The Browse Page](consume/discover/the-browse-page/README.md)
     * [Arweave Feed](consume/discover/the-browse-page/arweave-feed.md)
+    * [Browsing The Directories](consume/discover/the-browse-page/the-directories.md)
   * [The Library Page](consume/discover/the-library-page/README.md)
     * [Your Wallet](consume/discover/the-library-page/your-wallet.md)
     * [Favorite Songs](consume/discover/the-library-page/favorite-songs.md)
@@ -34,6 +35,12 @@
 ## 🍳 Curate
 
 * [The Mission](curate/the-mission.md)
+* [The Directory](curate/the-directory/README.md)
+  * [Directory Tags](curate/the-directory/directory-tags.md)
+  * [Directory Objects](curate/the-directory/directory-objects/README.md)
+    * [Directory Structure](curate/the-directory/directory-objects/directory-structure.md)
+    * [Track Entries](curate/the-directory/directory-objects/track-entries.md)
+    * [Playlist Entries](curate/the-directory/directory-objects/playlist-entries.md)
 * [Playlists](curate/playlists/README.md)
   * [Playlist Tags](curate/playlists/playlist-tags.md)
   * [Playlist Objects](curate/playlists/playlist-objects/README.md)
@@ -115,6 +122,10 @@
   * [Playlist Data Engine](create/build-your-vision/playlist-data-engine.md)
   * [Playlist Data Showcase](create/build-your-vision/playlist-data-showcase.md)
   * [Tagging Best Practices](create/build-your-vision/tagging-best-practices.md)
+  * [Querying The Directory](create/build-your-vision/querying-the-directory/README.md)
+    * [How It Loads Fast](create/build-your-vision/querying-the-directory/how-it-loads-fast.md)
+    * [Inside The Extract](create/build-your-vision/querying-the-directory/inside-the-extract.md)
+    * [Trigram Search](create/build-your-vision/querying-the-directory/trigram-search.md)
 
 ## 📼 Collect
 

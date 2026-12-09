@@ -11,3 +11,5 @@ The Browse Page lets you browse more libraries than just The Wizard's Library.&#
 * **Recent Playlists** - View the most recently uploaded playlists
 * **Featured Collections** - View a list of featured contracts.
 * **Artists** - Browse the artists in the Track Directory, A to Z.
+* **Genres** - Browse the Track Directory by genre, and drill into one to split it Primary / Tagged.
+* [**Playlists**](the-directories.md) - Browse the Playlist Directory, newest first or A to Z. All three directory buttons are covered in [Browsing The Directories](the-directories.md).
