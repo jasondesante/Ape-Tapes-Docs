@@ -23,7 +23,7 @@
   * [The Featured Page](consume/discover/the-featured-page.md)
   * [The Browse Page](consume/discover/the-browse-page/README.md)
     * [Arweave Feed](consume/discover/the-browse-page/arweave-feed.md)
-    * [Browsing The Directories](consume/discover/the-browse-page/the-directories.md)
+* [Browsing The Directories](consume/browsing-the-directories.md)
   * [The Library Page](consume/discover/the-library-page/README.md)
     * [Your Wallet](consume/discover/the-library-page/your-wallet.md)
     * [Favorite Songs](consume/discover/the-library-page/favorite-songs.md)

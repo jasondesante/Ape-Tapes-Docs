@@ -4,7 +4,7 @@ description: The front door to the researched index.
 
 # Browsing The Directories
 
-The Browse Page's directory buttons are the front door to [The Directory](../../../curate/the-directory/README.md) - the researched index of tracks and playlists. Everything on this page reads from those published files, and everything loads straight from the byte-range trick described in [Querying The Directory →](../../../create/build-your-vision/querying-the-directory/README.md).
+The Browse Page's directory buttons are the front door to [The Directory](../curate/the-directory/README.md) - the researched index of tracks and playlists. Everything on this page reads from those published files, and everything loads straight from the byte-range trick described in [Querying The Directory →](../create/build-your-vision/querying-the-directory/README.md).
 
 ### What You're Actually Looking At
 
@@ -12,7 +12,7 @@ Worth stopping on for a second, because it's easy to scroll past.
 
 The pages behind these buttons are a curated record of web3 music history. Every release the research could reach - pulled off the older platforms before they disappeared, deduplicated, URL-verified, tagged, and carried complete - sits in a couple of permanent files on Arweave. And it behaves like a database: artists A to Z, genres with counts, search that answers as fast as you type. The behavior is database. The hosting is a set of files anyone can read, forever, with no server, no query API, and no company in the middle of it.
 
-A database without a database server, queried by anybody's browser, that will outlive every company that has ever hosted a database. Nothing else in music works this way. The full story of how is in [Querying The Directory →](../../../create/build-your-vision/querying-the-directory/README.md) - but none of it is required reading. The buttons below just work.
+A database without a database server, queried by anybody's browser, that will outlive every company that has ever hosted a database. Nothing else in music works this way. The full story of how is in [Querying The Directory →](../create/build-your-vision/querying-the-directory/README.md) - but none of it is required reading. The buttons below just work.
 
 ### Artists
 
@@ -36,4 +36,4 @@ The hearts are unified: favoriting a track or playlist on a browse page uses the
 
 ***
 
-What you're browsing on all of these pages is described in [The Directory →](../../../curate/the-directory/README.md), and the reason it all loads instantly is [Querying The Directory →](../../../create/build-your-vision/querying-the-directory/README.md).
+What you're browsing on all of these pages is described in [The Directory →](../curate/the-directory/README.md), and the reason it all loads instantly is [Querying The Directory →](../create/build-your-vision/querying-the-directory/README.md).

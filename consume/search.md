@@ -1,47 +1,45 @@
+---
+description: One bar, one chip, everything in the directories.
+---
+
 # Search
 
-## Token and File Search
+The search bar at the top of the site is dominated by one mode: **Directory +**. Pick it from the chip at the right edge of the bar, type anything - a track title, an artist, a playlist name, a genre, a wallet address, an ENS name, an Arweave transaction id - and the directories answer in one merged, relevance-ordered feed.
 
-The search bar will currently search in the chain you choose, using the button next to the search bar.  All tokens on Ethereum and all files on Arweave.
+The chip remembers your choice, and it starts on Ethereum for new visitors - the other scopes are still there for chain-level hunting, listed below. But Directory + is where search lives now.
 
-![](<../.gitbook/assets/Screenshot 2025-07-12 at 1.16.56 AM.png>)
+## Directory + Searching
 
-## Ethereum Searching
+Type a few words and three searches fire at once - track titles and artist names, playlist names, and everything *inside* every playlist - all merged into one ranked feed. The match is typo-tolerant: "Damselfly" finds "Damsel Fly", and a longer clean run of your words beats scattered fragments. A query that lands as one exact phrase gets a premium, so titles win when they should.
 
-When set to Ethereum, you can search any wallet or contract address on the Ethereum blockchain. This allows you to explore NFTs containing music metadata associated with those addresses. Simply input the wallet or contract address in the search bar, and it will display relevant results.
+Above the results, five pills - **All, Tracks, Playlists, Artists, Genres** - filter the feed, each with a live count. **Load more results** digs deeper into the same search, and revealed tracks join the play queue: click any track and the queue is the feed itself, in order.
 
-### Ethereum Name Service
+Every row says why it matched. Playlists matched through their contents carry lines like `Matches playlist artist + 2 track matches` - and a playlist whose only match is a single strong track steps aside for that track entirely. Rows click through to the [directory pages](../curate/the-directory/README.md) as permalinks, so browser back walks naturally.
 
-ENS is supported.  You can search an ENS without the ".eth" and it should still work. You can even add spaces and it will get rid of them. &#x20;
+### It Also Recognizes The Chain Stuff
 
-For example if I search "Cosmo Doris" it will search "cosmodoris.eth" or if I search "City Stranger" it will search "citystranger.eth".  Which lets you search artist and label names more naturally if the ENS is registered.
+Paste or type a **wallet or contract address** (a `0x...` address) and Directory + probes it across the EVM chains - Ethereum mainnet tells you whether it's a contract or a wallet, and a row of chain chips (ETH, OP, BASE, POLY, ARB, ZORA) counts its tokens on each chain you toggle on. The chips remember which chains you picked, counts arrive as they finish, and every probe fails quietly: a flaky chain never blanks your directory results.
 
-Hopefully your favorite artists registered their wallets to their ENS and their record label contracts to their label names! If not, tell them to!
+Type an **ENS name** and it resolves on mainnet - "Cosmo Doris" finds cosmodoris.eth the same way the Ethereum scope does. An address with a verified reverse-ENS name shows the name instead of the hex, with the short address tucked into the subtitle. Contracts even pull their own art from their contract metadata.
 
-Currently if you type in any word that isn't an address (42 characters long starting with 0x) it will assume you are searching an ens.
+Type an **Arweave transaction id** and it becomes a card that says what it is: an Arweave playlist, a track, a raw audio file, an NFT - resolved by the same code the player runs on click. If that transaction turns out to be a playlist already in the Playlist Directory, the card upgrades itself into the full directory row.
 
-### Ethereum Testnet Searching
+### Why It's Instant
 
-When set to Ethereum Testnet, you can similarly search any wallet or contract address on the Ethereum Testnet blockchain. This is useful for testing and development purposes without the risks or costs associated with the Mainnet.
+The search runs against the published directory files - typo-tolerant trigram indexes your browser queries a few kilobytes at a time. No server, no waiting. The whole mechanism is documented in [Querying The Directory →](../create/build-your-vision/querying-the-directory/README.md).
 
-![](<../.gitbook/assets/Screenshot 2025-07-12 at 1.17.56 AM.png>)
+## The Other Scopes
 
-## Arweave Searching
+The chip has a scope for looking things up directly on the chains:
 
-For Arweave, you can switch the chain setting to Arweave and search using transaction IDs (tx\_ids). This enables you to find specific uploads, including **audio** files, **metadata** files, or **playlists**. If you are interested in searching Arweave tags, the Arweave Feed page is available.&#x20;
+* **Arweave** - a transaction id opens it in the player; any other term becomes a tag query in the [Arweave Feed](discover/the-browse-page/arweave-feed.md), filters panel already filled in.
+* **Ethereum** (and Optimism, Base, Polygon, Arbitrum, Zora) - a wallet or contract address, or any word as an ENS name, opened in the player for that chain. The chip's menu also carries a token-id **Range** filter for walking a contract start-to-end.
+* **Eth. Testnet** - raw contract addresses on Sepolia, for testing. No ENS here.
+* **Solana** - wallet searches, once you've set a Solana RPC URL in Settings → Network.
+* **Tezos** - wallets (`tz...`) and contracts (`KT1...`).
 
-On the Arweave Feed page you can search for audio files and playlists using specific tags, providing a more targeted search option than just using tx\_ids.
+Each scope's placeholder text in the bar tells you the format it wants.
 
-## Directory Searching
+## Pasted Links
 
-The **Directory+** scope searches inside [The Directory](../curate/the-directory/README.md) itself - the researched index of tracks, artists, playlists, and genres - all in one query, merged into a single relevance order.
-
-Type anything: a track title, an artist, a playlist name. Fuzzy matching is built in, so "Damselfly" finds "Damsel Fly", and searching a track title will also surface the playlists that contain it - a playlist doesn't have to be named after a song for the song to find it. What each result matched, and how strongly, is shown right on the result.
-
-Directory+ also recognizes the things the other scopes look for, across all of your selected chains:
-
-* **Wallet and contract addresses** (0x... addresses) get looked up on-chain - contracts report their token supply, wallets report what they hold.
-* **ENS names** resolve like they do on the Ethereum scope.
-* **Arweave tx\_ids** get recognized and pulled up directly.
-
-The reason this all loads instantly: the directories are published as files your browser queries a few kilobytes at a time. The whole story is in [Querying The Directory →](../create/build-your-vision/querying-the-directory/README.md).
+Paste a YouTube video link and it plays immediately - the chip doesn't matter. A YouTube *playlist* link points you at Import YouTube Playlist instead, since those import rather than play.
