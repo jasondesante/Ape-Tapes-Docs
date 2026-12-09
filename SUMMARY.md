@@ -23,13 +23,13 @@
   * [The Featured Page](consume/discover/the-featured-page.md)
   * [The Browse Page](consume/discover/the-browse-page/README.md)
     * [Arweave Feed](consume/discover/the-browse-page/arweave-feed.md)
-* [Browsing The Directories](consume/browsing-the-directories.md)
   * [The Library Page](consume/discover/the-library-page/README.md)
     * [Your Wallet](consume/discover/the-library-page/your-wallet.md)
     * [Favorite Songs](consume/discover/the-library-page/favorite-songs.md)
     * [Playlists](consume/discover/the-library-page/playlists.md)
     * [Followed Collections](consume/discover/the-library-page/followed-collections.md)
   * [Verified Contracts & Wallets](consume/discover/verified-contracts-and-wallets.md)
+* [Browsing The Directories](consume/browsing-the-directories.md)
 * [Search](consume/search.md)
 
 ## 🍳 Curate
