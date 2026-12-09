@@ -35,12 +35,6 @@
 ## 🍳 Curate
 
 * [The Mission](curate/the-mission.md)
-* [The Directory](curate/the-directory/README.md)
-  * [Directory Tags](curate/the-directory/directory-tags.md)
-  * [Directory Objects](curate/the-directory/directory-objects/README.md)
-    * [Directory Structure](curate/the-directory/directory-objects/directory-structure.md)
-    * [Track Entries](curate/the-directory/directory-objects/track-entries.md)
-    * [Playlist Entries](curate/the-directory/directory-objects/playlist-entries.md)
 * [Playlists](curate/playlists/README.md)
   * [Playlist Tags](curate/playlists/playlist-tags.md)
   * [Playlist Objects](curate/playlists/playlist-objects/README.md)
@@ -53,6 +47,12 @@
   * [Choosing An Image](curate/creating-a-playlist/choosing-an-image.md)
   * [Adding Songs](curate/creating-a-playlist/adding-songs.md)
   * [Uploading Playlist](curate/creating-a-playlist/uploading-playlist.md)
+* [The Directory](curate/the-directory/README.md)
+  * [Directory Tags](curate/the-directory/directory-tags.md)
+  * [Directory Objects](curate/the-directory/directory-objects/README.md)
+    * [Directory Structure](curate/the-directory/directory-objects/directory-structure.md)
+    * [Track Entries](curate/the-directory/directory-objects/track-entries.md)
+    * [Playlist Entries](curate/the-directory/directory-objects/playlist-entries.md)
 
 ## 💿 Create
 
@@ -117,15 +117,15 @@
     * [ABIs](create/smart-contracts/the-code/abis.md)
   * [Gas Examples](create/smart-contracts/gas-examples.md)
 * [Build Your Vision](create/build-your-vision/README.md)
+  * [Querying The Directory](create/build-your-vision/querying-the-directory/README.md)
+    * [How It Loads Fast](create/build-your-vision/querying-the-directory/how-it-loads-fast.md)
+    * [Inside The Extract](create/build-your-vision/querying-the-directory/inside-the-extract.md)
+    * [Trigram Search](create/build-your-vision/querying-the-directory/trigram-search.md)
   * [Infinite Players](create/build-your-vision/infinite-players.md)
   * [Minting Pages](create/build-your-vision/minting-pages.md)
   * [Playlist Data Engine](create/build-your-vision/playlist-data-engine.md)
   * [Playlist Data Showcase](create/build-your-vision/playlist-data-showcase.md)
   * [Tagging Best Practices](create/build-your-vision/tagging-best-practices.md)
-  * [Querying The Directory](create/build-your-vision/querying-the-directory/README.md)
-    * [How It Loads Fast](create/build-your-vision/querying-the-directory/how-it-loads-fast.md)
-    * [Inside The Extract](create/build-your-vision/querying-the-directory/inside-the-extract.md)
-    * [Trigram Search](create/build-your-vision/querying-the-directory/trigram-search.md)
 
 ## 📼 Collect
 
