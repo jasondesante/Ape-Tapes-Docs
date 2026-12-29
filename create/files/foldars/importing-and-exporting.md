@@ -6,7 +6,7 @@ description: Snapshots, Arweave manifests, and SART backups in; .json, .fpack, m
 
 ## Importing
 
-**Import** lives in the page head. Three input formats, one promise: what arrives as folders *stays* folders, and every import lands as a **new drive** - fresh id, zero revisions, no link to whoever published the original. Importing the same snapshot twice gives you two independent copies; nothing you import can ever write to someone else's drive.
+**Import** lives in the page head. Three input formats, one promise: what arrives as folders *stays* folders. You choose where it lands - a new drive of its own, grafted into your existing folder structure as one undoable step, or filed into Unsorted - and nothing you import ever writes back to whoever published it.
 
 ### Snapsharts
 
@@ -14,7 +14,7 @@ Paste a transaction id/URL or drop the file (`.json` or compressed `.fpack`). Yo
 
 ### Arweave Manifests
 
-A plain [path manifest](../../the-metadata-maker/manifest-maker/README.md) - the standard `arweave/paths` JSON that folders-on-Arweave tools have always produced - imports directly: every path becomes a real folder path, every entry a file pointer. Nested manifests are not followed (a manifest entry pointing at another manifest arrives as that file), and malformed paths are skipped and counted rather than failing the whole import. Legacy foldars shares - bare manifests from before the snapshot format - import through this same door, they just carry less metadata.
+A plain [path manifest](../../the-metadata-maker/manifest-maker/README.md) - the standard `arweave/paths` JSON that folders-on-Arweave tools have always produced - imports directly: every path becomes a real folder path, every entry a file pointer. Nested manifests are not followed (a manifest entry pointing at another manifest arrives as that file), and malformed paths are skipped and counted rather than failing the whole import.
 
 Two collection tools live next door for manifests already on the web:
 

@@ -38,7 +38,7 @@ Range requests go to whichever gateway will actually serve them well: fresh uplo
 
 ### The Container
 
-Everything below describes **foldars/pack v1** - readers refuse a higher version with a "needs a newer app" gate, and nothing has shipped against an older one. All integers little-endian. The file opens with:
+Everything below describes **foldars/pack v1** - readers refuse a higher version with a "needs a newer app" gate. All integers little-endian. The file opens with:
 
 ```
 magic        4B   'F','P','K','1'

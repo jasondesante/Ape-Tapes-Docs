@@ -14,7 +14,7 @@ The reason to save one: your working drive is local to your browser, and a snaps
 
 1. **The prep screen tells you the truth first.** How many changes since your last snapshart, how many files, what's excluded (files with no data pointer yet - placeholders the importer parked, which "will not publish"), what's staged, how many empty folders, and the price in your currency before anything is signed. You can rename the drive right there.
 2. **Compress is on by default.** The compressed format (see [How Snapshots Stream →](how-snapshots-stream.md)) is smaller on the wire and lets the public viewer stream it folder-by-folder. Both sizes are quoted before you commit, and past **20,000 files** compression locks on - at that scale a JSON snapshot isn't just slower for every visitor, it stops being practical at all.
-3. **Sign & publish** signs with your connected wallet and uploads one file. Your local drive is saved *before* the upload starts, so a failed upload costs you nothing.
+3. **Sign & publish** signs with your connected wallet and uploads one file. Your local drive is saved *before* the upload starts - a failed upload leaves your drive exactly as it was, ready to try again.
 4. **The receipt lands in Unsorted → Files**: `snapshart-rev-N.json`, one per save (the last one wins), plus the new transaction id in a dialog when it's done. A background check then compares bytes across gateways and tells you whether the network is serving your snapshot yet.
 
 ## What Gets Published
