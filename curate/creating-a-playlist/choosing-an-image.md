@@ -29,7 +29,11 @@ You can generate a clean or dirty collage that is made up of the artwork for the
 
 A clean collage looks like all the artwork is neatly placed on a grid. Example below:
 
+![](../../.gitbook/assets/2f084fc1-914b-4d54-ac2a-8ff3bbcfd949.jpeg)
+
 A dirty collage looks like all the artwork is scattered on top of each other. Example below:
+
+![](../../.gitbook/assets/dcd383e5-9565-4d00-9d95-5a774aaf532b.jpeg)
 
 ### Upload Image
 

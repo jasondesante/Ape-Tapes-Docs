@@ -8,6 +8,8 @@ The artist can mint copies one at a time to decide who gets them, or it can be s
 
 The supply of each generation can be visualized like a tree.
 
+<figure><img src="../../../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+
 As you can see from this detailed render of a simulation there will be more tokens of a rarity the farther down it goes in generations.  In other words, the "Gen 2" will always be the most rare copy, and the 1/1 will be the most rare overall.  In the above simulation, the "Gen 4" tokens are the least rare.&#x20;
 
 ## Code

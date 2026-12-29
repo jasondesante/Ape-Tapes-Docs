@@ -33,3 +33,5 @@ layout:
 
 6. **Rinse and repeat.**
 
+![](../../../../.gitbook/assets/xpression06.png)
+

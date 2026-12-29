@@ -9,5 +9,5 @@ For the full credits click "Show Credits" here:\
 
 ![](https://arweave.net/jQPxz25EUHs4fh3NnY7TjygMuuEEhl1fPvJad5KicGg)[Kupeh Rodriguez](https://twitter.com/kupeh_rod): Contract Wizard, Hat, Ape Tapes
 
-[wizardsmol](https://twitter.com/wizardsmol): Smol Tapes
+![](../.gitbook/assets/Red_with_black_background.png)[wizardsmol](https://twitter.com/wizardsmol): Smol Tapes
 

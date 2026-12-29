@@ -30,7 +30,7 @@ Depending on how the artist wants to do it, generations/rarities can be viewed i
 
 The "Gen 2" copies can be treated as "1st edition" tokens.  Think 1st edition Pokemon cards.  Another way to think of it could be color coded item rarities in MMORPGs like WoW, or games like Team Fortress 2 or CounterStrike.
 
-&#x20;
+&#x20;![](../../../.gitbook/assets/download.png)
 
 #### A way to reward collaborators
 
