@@ -1,10 +1,20 @@
 ---
 description: >-
-  Welcome to open source streaming.  Giving the listeners and artists their
-  ownership.
+  Welcome to open source streaming. Giving listeners and artists their
+  ownership, and music that deserved an audience a way to be found.
 ---
 
 # Welcome
+
+## Why any of this exists
+
+The best music ever made is probably not the music you think is the best. Some of it is. A lot of it was made by people who never got famous. They put their whole lives into the work, found maybe a small audience, and never got back what they put in. The music was good. Nothing existed to find it.
+
+Discovery and curation are the most important things in music. Discovery is how you stumble onto music you had no idea was out there. Curation is someone who loves a song pointing at it and saying: listen to this. Together they decide which music reaches people, and what reaches people shapes culture. Right now that job mostly goes to whoever can buy attention. A natural, decentralized system hands the call back to listeners: you can step out of the bubble into completely separate subcultures. Not one walled garden.
+
+It's about love. Some people put all the love they had into their music and got almost nothing back. Their music would make people's lives better if people could actually hear it.
+
+This part is personal. Most of the music I love comes from small local scenes and smaller artists online. If any of this works, other people find it. That belief is why these tools exist. [The Mission](curate/the-mission.md) is where it becomes actual work.
 
 ## The Problem That Started Everything
 
