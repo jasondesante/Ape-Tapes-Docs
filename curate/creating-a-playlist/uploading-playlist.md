@@ -6,8 +6,6 @@ Uploading a playlist with The Contract Wizard is simple. &#x20;
 
 Go to your created playlists, click the button with the 3 vertical dots for the playlist you want to upload. From there click "Upload Playlist".  Then you will see the upload menu where you can review the playlist, make any final changes, and upload.
 
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-12 at 11.32.35 PM.png" alt=""><figcaption></figcaption></figure>
-
 ## Before Publishing
 
 Before publishing a playlist it's recommended that you choose an image, have a description, genre and tags.  You can also set custom tags, and licenses.
@@ -19,8 +17,6 @@ Custom tags are stored as `Search-Tag` entries, and the playlist Title, Genre, a
 If your cover was uploaded or made as a collage, its 500px and 50px resized variants ride along in the playlist file as `image_small` and `image_thumb` — players use them to load your cover faster.
 
 Adding a license like a UDL could be cool if you want to control access to the playlist itself.
-
-![](<../../.gitbook/assets/Screenshot 2025-07-12 at 11.16.49 PM.png>)
 
 Once you're ready to publish your playlist, click the upload button.
 

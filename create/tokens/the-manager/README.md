@@ -21,8 +21,6 @@ The Manager is currently organized into 4 main tabs:
 
 There's also the top row of minting buttons that includes the "Mint Master" and "Mint Copy" buttons, which are always there.
 
-<figure><img src="../../../.gitbook/assets/Screenshot 2025-07-18 at 10.18.25 PM.png" alt=""><figcaption></figcaption></figure>
-
 old video:
 
 {% embed url="https://youtu.be/IFTleNte61I" %}

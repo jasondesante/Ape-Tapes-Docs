@@ -2,8 +2,6 @@
 
 Set the Base metadata, Contract metadata, add or change any amount of song metadata files.
 
-<figure><img src="../../../.gitbook/assets/Screenshot 2025-07-19 at 12.58.52 AM.png" alt=""><figcaption></figcaption></figure>
-
 ## Formula For A Link
 
 The metadata links are made up of two parts: the baseURI + the path. &#x20;

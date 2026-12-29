@@ -2,8 +2,6 @@
 
 The collections tab shows you all the contracts, wallets, and artists you've followed.
 
-![](<../../../.gitbook/assets/Screenshot 2025-07-12 at 4.36.52 AM.png>)
-
 This page shows:
 
 ## Favorite Contracts

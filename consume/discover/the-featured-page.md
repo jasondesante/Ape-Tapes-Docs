@@ -2,8 +2,6 @@
 
 The Featured Page is currently the home page when you go to Listen.  There are 4 modules in The Featured Page:
 
-![](<../../.gitbook/assets/Screenshot 2025-07-12 at 3.50.58 AM.png>)
-
 ## The Wizard's Library
 
 View all the contracts in The Wizard's Library on the selected network.  Clicking on an image will load that contract's collection.  Works on Ethereum mainnet and Sepolia testnet.

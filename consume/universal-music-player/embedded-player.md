@@ -18,8 +18,6 @@ Go to the Settings page, and there will be a button called "Config Embed". &#x20
 
 The Embed Config page lets you configure the embedded link.  It generates a preview of the embed link right next to the input so you can tweak how things look. You can create embedded windows of players and store pages.
 
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-11 at 11.51.15 PM.png" alt=""><figcaption></figcaption></figure>
-
 * You can put the url to any player page link or store page link into the "Configuration" input field.
 * For player links you can use the "Player Options" to choose some special options.&#x20;
 

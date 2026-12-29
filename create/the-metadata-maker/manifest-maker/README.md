@@ -8,8 +8,6 @@ This page is where you upload all the metadata files for your collection into on
 
 ## Creating A Manifest
 
-<figure><img src="../../../.gitbook/assets/Screenshot 2025-07-17 at 2.59.32 AM.png" alt=""><figcaption></figcaption></figure>
-
 ### Step 1 - Import/Create
 
 Name your folder and choose to create a new manifest or import an existing manifest.
@@ -17,8 +15,6 @@ Name your folder and choose to create a new manifest or import an existing manif
 Import an existing manifest by clicking "Select Manifest". This opens the [File Picker](../../files/file-picker.md) and shows your manifests so you can choose which collection to upgrade.
 
 ***
-
-<figure><img src="../../../.gitbook/assets/Screenshot 2025-07-17 at 3.32.05 AM.png" alt=""><figcaption></figcaption></figure>
 
 ### Step 2 - Select Files
 
@@ -29,8 +25,6 @@ Click the "Select Metadata Files" button to open the [File Picker](../../files/f
 You can replace metadata files if you imported an existing folder. This is very awesome and simplifies upgrading an existing collection by a lot of steps.
 
 ***
-
-<figure><img src="../../../.gitbook/assets/Screenshot 2025-07-17 at 11.22.28 PM.png" alt=""><figcaption></figcaption></figure>
 
 ### Step 3 - Configure Manifest
 
@@ -43,8 +37,6 @@ There's also an option to name the paths in the manifest by numbers or the origi
 Once you're ready click upload and sign. The new files will be uploaded along with the manifest file detailing the folder structure.
 
 ***
-
-<figure><img src="../../../.gitbook/assets/Screenshot 2025-07-17 at 11.21.19 PM.png" alt=""><figcaption></figcaption></figure>
 
 ### Step 4 - Upload Complete
 

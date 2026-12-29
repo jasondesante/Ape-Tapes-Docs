@@ -6,7 +6,7 @@ description: Lots and lots of hotkeys
 
 The visualizer has lots of hotkeys. 90 last time I counted. Hotkeys are case sensitive.<br>
 
-<div data-full-width="true"><figure><img src="../../../.gitbook/assets/Screenshot 2025-07-12 at 3.06.28 AM.png" alt="Visualizer Hotkeys keyboard map"><figcaption><p>Visualizer Hotkeys (made with <a href="https://archie-adams.github.io/keyboard-shortcut-map-maker/">https://archie-adams.github.io/keyboard-shortcut-map-maker/</a> )</p></figcaption></figure></div>
+<div data-full-width="true"></div>
 
 ### Modes
 
@@ -15,8 +15,6 @@ The visualizer has lots of hotkeys. 90 last time I counted. Hotkeys are case sen
 * Toggle Fullscreen - f
 * Toggle UI Visibility - g
 * Add Random Avatar - z
-
-
 
 ## Camera
 
@@ -37,8 +35,6 @@ The visualizer has lots of hotkeys. 90 last time I counted. Hotkeys are case sen
 * Toggle Traveler's Mode - t (only in fps mode) - When enabled, the spawn point will move when you next exit FPS mode.
 * Change Sound Guns - e - Guns make sounds and delete avatars when shot. Left click and right click the ground, sky, 3d model or avatars for different sounds.  Shift also makes a sound.
 
-
-
 ## Dancers
 
 ### Animations
@@ -52,8 +48,6 @@ The visualizer has lots of hotkeys. 90 last time I counted. Hotkeys are case sen
 
 * Spread Out Avatars - k
 * Line Up Avatars - l
-
-
 
 ## Layers
 
@@ -100,8 +94,6 @@ When not in FPS mode you can use:
 * Fast forward - 0, "C" - Fast forwards YouTube video 10 seconds&#x20;
 * Lower Video Opacity - x - Lowers YouTube video opacity 0.1
 * Raise Video Opacity - c - Raises YouTube video opacity 0.1
-
-
 
 ## 3D World Stuff
 

@@ -10,8 +10,6 @@ Upload your audio permanently in seconds.  Decentralized storage is just a click
 
 This is your instant entry into the world of decentralized music.
 
-<figure><img src="../../../.gitbook/assets/Screenshot 2025-07-14 at 1.07.02 AM.png" alt=""><figcaption><p>Find the audio upload page from the sidebar, browse page, or create page.</p></figcaption></figure>
-
 ### Path To Metadata
 
 Once you upload a track, you'll quickly see the need for metadata. Add pictures, credits, and more with The Metadata Maker.

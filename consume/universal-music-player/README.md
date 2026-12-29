@@ -6,8 +6,6 @@ You can favorite tracks and collections to curate your library.
 
 The player is made up of two parts, the player page (top), and the player controls (bottom).
 
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-10 at 6.43.43 PM.png" alt=""><figcaption></figcaption></figure>
-
 ## Where To Listen
 
 Look up your friends' collections, any contract, or playlist with [search](../search.md). Browse all the music in the [Browse page](../discover/the-browse-page/), or check out the featured collections and published playlists in the [Featured page](../discover/the-featured-page.md).

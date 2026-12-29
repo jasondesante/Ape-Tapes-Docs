@@ -10,4 +10,3 @@ From there you will name the new playlist.
 
 The songs you select will be added to the playlist when you create a new one.
 
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-12 at 10.58.15 PM.png" alt=""><figcaption></figcaption></figure>

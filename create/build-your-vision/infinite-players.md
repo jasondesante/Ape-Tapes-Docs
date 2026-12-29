@@ -81,41 +81,23 @@ You really can make infinite amounts of metaverse compatible players with this p
 
 A Pikachu winamp theme player - [here](https://websim.ai/c/NeX6t7t6frczOZ25n)
 
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-21 at 12.12.39 AM.png" alt=""><figcaption></figcaption></figure>
-
 A regular theme winamp player - [here](https://websim.ai/c/TKkgnknz47geYbXdG)
 
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-21 at 12.13.07 AM.png" alt=""><figcaption></figcaption></figure>
-
 A Jackie Chan theme winamp player with code to embed it in to other sites - [here](https://websim.ai/c/x4kzZRONtEOD7vM6y)
-
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-21 at 12.13.27 AM.png" alt=""><figcaption></figcaption></figure>
 
 ### Simple Players
 
 A 90s Retro Cosmic Arweave Playlist Explorer - [here](https://websim.ai/c/wFUjy7DSsnL6syh9q)
 
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-21 at 12.13.56 AM.png" alt=""><figcaption></figcaption></figure>
-
 Simple Memphis Milano themed Arweave playlist player - [here](https://websim.ai/c/E6CiRFD3HIQevs0QG)
 
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-21 at 12.14.17 AM.png" alt=""><figcaption></figcaption></figure>
-
 A player with bouncing balls - [here](https://websim.ai/c/9u2o0g3goU0Twomwj)
-
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-21 at 12.14.43 AM.png" alt=""><figcaption></figcaption></figure>
 
 ### Getting Interesting
 
 3D VR/AR demo of a simple metaverse player - [here](https://node1.irys.xyz/hVtSQBCc8qCQsJR_CkMp8z4ovJR7jHj89XZmF51yNCM)
 
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-21 at 12.15.44 AM.png" alt=""><figcaption></figcaption></figure>
-
 Generative theme park where every track in the playlist is a different rideable rollercoaster of different length - [here](https://websim.ai/c/iPH3f5nHPI0OZhmZU)
 
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-21 at 12.16.36 AM.png" alt=""><figcaption></figcaption></figure>
-
 Player that lets you generate your own visualizers with a prompt - [here](https://websim.ai/c/QT6bMTSy8No66E9WP)
-
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-21 at 12.17.38 AM.png" alt=""><figcaption></figcaption></figure>
 

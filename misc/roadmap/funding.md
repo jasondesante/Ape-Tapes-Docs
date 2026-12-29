@@ -1,7 +1,5 @@
 # Funding
 
-![](../../.gitbook/assets/300px-Gnomes\_plan.jpeg)
-
 ## Actual Plans For Funding
 
 If this gets a bit of attention, the server bills will quickly start and add up, and without a way to balance that, it's going to be hard.  This is because by default, all artists make 100% from their contract.  No one takes a cut by default.

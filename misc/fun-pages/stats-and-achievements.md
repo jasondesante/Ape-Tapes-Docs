@@ -12,8 +12,6 @@ Everything on it is yours and stays on your device. Nothing is uploaded.
 
 ### General Stats
 
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-31 at 3.31.34 AM.png" alt=""><figcaption></figcaption></figure>
-
 General Stats has over 80 stats across 10 different categories. The time-based ones count up in real time while you sit there.
 
 The four stat blocks at the top cover general totals, extra computed stats, wallet stats, and contract stats. Under those are six activity categories:
@@ -27,15 +25,11 @@ The four stat blocks at the top cover general totals, extra computed stats, wall
 
 ### Song Stats
 
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-31 at 3.31.25 AM.png" alt=""><figcaption></figcaption></figure>
-
 View your listening activity on the Song Stats tab. Every track you have played, in a sortable table, 15 per page.
 
 Songs are grouped by audio file rather than by token, so the same track collected from three different contracts shows up once with its plays added together. Sort by any column, click a column again to flip the direction, and click a thumbnail to see the art full screen.
 
 ### Insights
-
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-31 at 3.32.04 AM.png" alt=""><figcaption></figcaption></figure>
 
 The Insights tab shows you different leaderboards related to your activity around different subjects.  Most listened to track, most searched query, most common genre.  You can view the insights in a chart or list.
 
@@ -44,8 +38,6 @@ Time-based boards rank total time by artist, song, album, and year. Count-based 
 Recently Played Lists sits at the bottom, showing the favorited users, labels, and playlists you played most recently.
 
 ### Achievements
-
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-31 at 3.32.31 AM.png" alt=""><figcaption></figcaption></figure>
 
 The Achievements tab contains the list of all the achievements that you can unlock on the site. Currently there are 321 achievements to unlock, with a gamerscore and a completion percentage at the top.
 

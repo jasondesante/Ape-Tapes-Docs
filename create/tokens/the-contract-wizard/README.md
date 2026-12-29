@@ -5,8 +5,6 @@
 * Every song is minted as a digital master with copies having on chain rarity. [Read more about 721J](../../smart-contracts/721j-concepts/)
 * The Wizard's Library is an important part in a decentralized autonomous music network (DAMN).
 
-<figure><img src="../../../.gitbook/assets/TheContractWizard_ft.gif" alt=""><figcaption></figcaption></figure>
-
 ## Who is the Contract Wizard?
 
 The Contract Wizard is a cartoon character who loves music, creates contracts for artists and lives in a library.  The Contract Wizard helps artists that want to create original tokens of their work.  These original tokens have copies made from them that are +1 rarity of the original.  This is more explained in the [721J Contract section](../../smart-contracts/721j-concepts/).&#x20;
@@ -32,8 +30,6 @@ Goerli: `0x9256A71305A1f26C1530f70Fb7594eA2493CB18B` [Link](https://goerli.ether
 ### Future Plans
 
 The Contract Wizard hopes to show up on other chains soon, like Ethereum layer 2s.
-
-
 
 #### Old videos (outdated):
 

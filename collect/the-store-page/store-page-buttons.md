@@ -10,8 +10,6 @@ You can find the copy buttons for each song on the right side of the screen.
 
 When you click the copy button, you'll see the options to create a copy.
 
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-21 at 12.29.45 AM.png" alt=""><figcaption><p>This is what the popup looks like to mint a copy</p></figcaption></figure>
-
 When the window pops up, it'll show an image preview of the token you'll be creating, the mint price and remaining supply of the song. You can choose to mint the copy to your wallet or some else's.
 
 The reason you want to mint directly to someone's wallet that isn't yours is to honor the spirit of copying tapes and cds to friends to share the love of music. If you like a song you'd want to share it by minting copies to your friends. Or maybe you want to copy trade with someone who has a token you don't have and trade copies to each other.
@@ -27,8 +25,6 @@ To the right of the copy button is the info button. It's icon looks like the Con
 {% embed url="https://pduxa3myz6uqwffz45fces4a3ociwp364s6iiuvxnxt3d3l7pjla.arweave.net/eOlwbZjPqQsUuedKIkuA24SLP37kvIRSt23nse1_elY" %}
 
 When you click the info button a window will pop up.
-
-<figure><img src="../../.gitbook/assets/Screenshot 2024-07-09 at 4.12.14 PM.png" alt=""><figcaption><p>This is what the info popup looks like</p></figcaption></figure>
 
 This shows you more info about the token. This includes the name, artist, Token Id, Song Id, and generation (rarity). The current supply, contract address and metadata url are also listed.
 

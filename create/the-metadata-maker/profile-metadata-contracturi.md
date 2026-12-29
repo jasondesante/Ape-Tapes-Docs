@@ -4,8 +4,6 @@ The Profile Metadata Maker gathers the pictures, description, important links an
 
 ## Required
 
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-17 at 12.25.45 AM.png" alt=""><figcaption></figcaption></figure>
-
 The required fields in the Profile Metadata Maker are: &#x20;
 
 * Title/Name
@@ -15,8 +13,6 @@ The required fields in the Profile Metadata Maker are: &#x20;
 The "Required" tab also contains an optional "Description" field (it's recommended you fill that out).
 
 ## Optional
-
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-17 at 12.25.19 AM.png" alt=""><figcaption></figcaption></figure>
 
 Other optional fields include bonus images, and [social media links](metadata-standards/contract-metadata.md#social-media-links). Use the extra images to make your record label stand out.
 

@@ -16,8 +16,6 @@ To create a contract:
 4. When the Contract Wizard asks if you are here to make a contract, click "Yes".
 5. Enter the name, symbol, and price for your new contract.
 
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-21 at 1.32.22 AM.png" alt=""><figcaption></figcaption></figure>
-
 6. Confirm in your wallet then wait for network confirmation
 7. Congratulations!  You now have your own contract!
 

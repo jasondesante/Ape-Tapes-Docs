@@ -2,8 +2,6 @@
 
 The Player Page loads up when you click on collections and playlists. It shows lists of tracks.
 
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-11 at 8.01.17 PM.png" alt=""><figcaption></figcaption></figure>
-
 ## Main Buttons
 
 The main buttons to the player are:
@@ -28,19 +26,13 @@ The filters for contracts and traits are in the sidebar. Find exactly what you'r
 
 You can filter in or out any contract from the list of tokens. Click expand to show a larger list of all the contracts and also toggle between contract address and name. To the right of expand is a hidden "-" button which will change the filter from include to exclude. By default when you click a contract it will only show the tracks that match that contract, but if you click the exclude "-" it will change so every contract you select will be **removed** from the larger list. So you can properly remove spam from your wallet, and then save the clean list as a playlist, for example.
 
-#### ![](<../../.gitbook/assets/Screenshot 2025-07-10 at 6.46.27 PM.png>)
-
 ### Filter Any Trait
 
 You can filter traits and values from the attributes, and only show the matches. You can filter just the trait, or trait and value. You can even search two sets of trait type and values, by clicking "+".
 
-![](<../../.gitbook/assets/Screenshot 2025-07-11 at 8.07.10 PM.png>)
-
 ### Sort Any Token
 
-You can rearrange and sort the list any way you want. Just choose the trait at the top row of the list. Click the "..." (next to "Album" in the image below) to choose which trait to sort by. Then toggle order: ascending, descending and off.
-
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-11 at 11.11.51 PM.png" alt=""><figcaption></figcaption></figure>
+You can rearrange and sort the list any way you want. Just choose the trait at the top row of the list. Click the "..." next to the column name (like "Album") to choose which trait to sort by. Then toggle order: ascending, descending and off.
 
 ## View Images
 
@@ -49,8 +41,6 @@ You can view the main image for the track or collection, as well as optional ban
 ## Explore Song Info
 
 Click on the options for a song. It will look up the owner and contract where you can further explore. You can also share or embed a link, add to playlist, favorite, play, download audio, view metadata and more from the song's info drawer.
-
-![](<../../.gitbook/assets/Screenshot 2025-07-11 at 11.05.52 PM.png>)
 
 ## Safety First
 

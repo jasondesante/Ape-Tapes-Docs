@@ -13,11 +13,9 @@ One thing to understand first: **foldars never copies your files.** A file in fo
 * **[Drives And Folders](drives-and-folders.md)** - virtual drives, the reserved folders (Unsorted, Trash, Local Metadata), filing, and the auto-filing that catches your new uploads.
 * **[Views And Selection](views-and-selection.md)** - columns, grid, and list; band-selecting, keyboard work, dragging, undo, and the details drawer.
 * **[Snapsharts](snapsharts.md)** - saving a drive to Arweave as a permanent, versioned snapshot. *Snapshart* is the site's word for it - you'll see it all over the UI.
-* **[Sharing A Snapshot](sharing.md)** - LIVE and FROZEN links, and how the site proves a drive belongs to its original creator.
-* **[The Public Viewer](the-public-viewer.md)** - the page at `/#/snap/...` where anyone can browse a shared snapshot, wallet or not, and pull it into their own foldars.
-* **[Importing Into Foldars](importing.md)** - foldars snapshots, plain Arweave manifests, and SART backups of ArDrive drives. Folders from other apps arrive intact.
-* **[Exporting And Downloads](exporting-and-downloads.md)** - the same formats going the other way, plus the zip downloader with pause-and-resume.
-* **[How Snapshots Stream](how-snapshots-stream.md)** - the builder-facing story of why a shared snapshot loads folder-by-folder instead of all-at-once. [Inside The Pack](inside-the-pack.md) goes byte by byte.
+* **[Sharing A Snapshot](sharing.md)** - LIVE and FROZEN links, how the site proves a drive belongs to its original creator, and the public viewer where those links land.
+* **[Importing And Exporting](importing-and-exporting.md)** - snapshots, Arweave manifests, and SART backups of ArDrive drives coming in; the same formats going out, plus the zip downloader with pause-and-resume.
+* **[How Snapshots Stream](how-snapshots-stream.md)** - the builder-facing story of why a shared snapshot loads folder-by-folder instead of all-at-once, byte format included.
 
 ***
 

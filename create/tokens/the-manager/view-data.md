@@ -4,8 +4,6 @@ On The Manager Page you can quickly view the most important information as well 
 
 ## Main Tab
 
-<figure><img src="../../../.gitbook/assets/Screenshot 2025-07-18 at 10.30.39 PM.png" alt=""><figcaption></figcaption></figure>
-
 On the **Main** tab, you can view the: &#x20;
 
 * Total amount of tokens
@@ -14,8 +12,6 @@ On the **Main** tab, you can view the: &#x20;
 * Contract address
 
 ## Info Tab
-
-<figure><img src="../../../.gitbook/assets/Screenshot 2025-07-18 at 10.31.21 PM.png" alt=""><figcaption></figcaption></figure>
 
 On the Info tab you can view a lot more data.
 

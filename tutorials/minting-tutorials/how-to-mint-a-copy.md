@@ -11,8 +11,6 @@ To mint a copy:
 4. Choose if you will mint to your wallet, or another wallet. ETH or ERC-20. Recycle or normal.
 5. Click Mint.
 
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-21 at 1.28.03 AM.png" alt=""><figcaption></figcaption></figure>
-
 ## Video
 
 Watch this video!

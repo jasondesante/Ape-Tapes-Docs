@@ -11,8 +11,6 @@ To set a promotion:
 2. On the Create page, click the "Contract Manager" button.
 3. On the Contract Manager page, scroll to "Promotions", and click the "Set Promo" button.
 
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-21 at 1.20.18 AM.png" alt=""><figcaption></figcaption></figure>
-
 4. A window will pop up and give you options. There is a switch to choose one of two types of promos, Contract Wide, or Specific Promo. &#x20;
 5. Set the options for your promo.
 6. Click the "Set Promo" button to confirm
@@ -53,7 +51,7 @@ If both options are set it will require a specific rarity of a specific song for
 
 Once you have created your first promo you will be able to see it displayed in the Contract Manager page.  If you have more than one promo set you will be able to see all of the active promos displayed in a list that you can click through.
 
-In the image below you can see an example of this.
+The embed below shows an example.
 
 {% embed url="https://v4wh4jhp624hvsfiv3uyhfnelodzxay3nbgv6fdyb3vjgwgx7myq.arweave.net/ryx-JO_2uHrIqK7pg5WkW4ebgxtoTV8UeA7qk1jX-zE" %}
 

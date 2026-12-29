@@ -2,8 +2,6 @@
 
 You can create new originals on The Manager page. This is the most important functionality on the page.
 
-<figure><img src="../../../.gitbook/assets/Screenshot 2025-07-19 at 12.05.40 AM.png" alt=""><figcaption></figcaption></figure>
-
 ## Before Minting
 
 Minting the original token is the last step. Previous steps include uploading the files, creating every metadata file and uploading a manifest. Are you ready?
@@ -24,15 +22,11 @@ The choice of 1-3 rarities is meant to provide an option and not force someone t
 
 ### List Mode
 
-<figure><img src="../../../.gitbook/assets/Screenshot 2025-07-19 at 12.05.53 AM.png" alt=""><figcaption></figcaption></figure>
-
 The list mode lets you visually see the picture for each piece of metadata, you can also search to filter if your manifest is a large list.  This makes selecting the metadata a lot easier than remembering the paths for each rarity. This is a huge improvement.
 
 ***
 
 ### Input Mode
-
-<figure><img src="../../../.gitbook/assets/Screenshot 2025-07-19 at 12.06.01 AM.png" alt=""><figcaption></figcaption></figure>
 
 Input Mode is the manual way of entering in the data, writing in the songURI on your own.  Make sure you don't make any mistakes! This isn't complicated, but it's easier to make mistakes and takes longer to do.
 
@@ -61,8 +55,6 @@ It is highly recommended to [use 0xSplits](https://app.splits.org/) for their hi
 ***
 
 ## Clicking Mint
-
-<figure><img src="../../../.gitbook/assets/Screenshot 2025-07-19 at 12.31.07 AM.png" alt=""><figcaption></figcaption></figure>
 
 Once you're comfortable, mint the original and The Contract Wizard will congratulate you.  The Manager page should have an updated total of originals and shortly after your wallet should refresh.
 

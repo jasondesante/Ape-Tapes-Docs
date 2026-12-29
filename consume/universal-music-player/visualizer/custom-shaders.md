@@ -2,8 +2,6 @@
 
 A cool feature of the visualizer is the ability to bring your own custom written shaders and import them into the shader layer. Just open the shader menu and click "Create New" to code a custom shader.
 
-<figure><img src="../../../.gitbook/assets/Screenshot 2025-07-13 at 11.50.18 PM.png" alt=""><figcaption><p>Add your own custom shaders with the "Create New" button</p></figcaption></figure>
-
 ## Audio-Reactive Fragment Shaders
 
 The visualizer uses **fragment shaders** - specialized programs that run on your GPU to generate real-time graphics. These shaders execute once for every pixel on your screen, potentially millions of times per frame, which is why they can create such smooth and complex visual effects.

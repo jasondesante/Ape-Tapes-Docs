@@ -16,8 +16,6 @@ You might find some music you've never heard before when browsing the different 
 
 Listen, look at the art, view the info, and mint a copy while in the store. These mints go directly to supporting artists. If you want to support an artist, there's nothing better than direct support.
 
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-20 at 11.20.07 PM.png" alt=""><figcaption></figcaption></figure>
-
 #### Once It's Gone it's Gone
 
 Once a song is sold out, it will not recognize as being staked by the smart contract, which will remove it from the store page. &#x20;

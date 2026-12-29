@@ -6,8 +6,6 @@ There's a lot of possible fields when creating metadata for a track. The Song Me
 
 ## Required
 
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-16 at 11.45.53 PM.png" alt=""><figcaption></figcaption></figure>
-
 The required fields in the Song Metadata Maker are: &#x20;
 
 * Title
@@ -29,8 +27,6 @@ When you add audio, there's more than just adding the url to the audio file.  Th
 When you add a file, it should be automatically analyzed and the site should make it's best guess about what the type, quality, and duration are.
 
 ## Optional
-
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-16 at 11.48.57 PM.png" alt=""><figcaption><p>Open each category to see what's inside!</p></figcaption></figure>
 
 The optional tab is broken down into 3 main categories: Album/Project, Metadata, and Files. &#x20;
 
@@ -63,8 +59,6 @@ These other fields are optional for the Song URI.  Some notable optional fields 
 * [Midi](metadata-standards/token-metadata/noteworthy-traits.md#midi)
 
 ## Extra
-
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-16 at 11.56.53 PM.png" alt=""><figcaption></figcaption></figure>
 
 The Extra tab contains additional categories of metadata that unlock new functionality. These are:
 

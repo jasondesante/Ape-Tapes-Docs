@@ -18,8 +18,6 @@ To create an original 1/1:
 4. You then have a choice for how many pieces of metadata to set.  Does your token have 1 piece of metadata that the original and copies share? Do you include another piece of metadata for generation 2? Or add 3 pieces of metadata (which I consider to be the right amount to start).
 5. Enter in the Song URIs for each piece of metadata, and the total supply (maximum amount of copies) for the song.
 
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-21 at 1.22.44 AM.png" alt=""><figcaption></figcaption></figure>
-
 6. Click Mint
 7. Confirm in your wallet, wait
 8. Celebrate!
@@ -44,15 +42,11 @@ With a split contract, you can manage all sorts of crazy splitting up of royalti
 
 You can also have the flexibility to change the split address after creating an original.
 
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-21 at 1.23.45 AM.png" alt=""><figcaption></figcaption></figure>
-
 ## Video
 
 {% embed url="https://youtu.be/wRmICbb2ZvQ" %}
 
 ## How To Make A Split Contract
-
-
 
 Check out [#0xsplits](../../misc/external-links/#0xsplits "mention")
 

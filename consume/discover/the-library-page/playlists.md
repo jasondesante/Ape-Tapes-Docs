@@ -2,8 +2,6 @@
 
 This page shows a bunch of modules related to playlists.  View your created, favorited, and published playlists all in one spot. This page currently has a combination of playlists that are unique to you, and playlists that are made by other people.
 
-![](<../../../.gitbook/assets/Screenshot 2025-07-12 at 4.37.25 AM.png>)
-
 ### Created Playlists
 
 This lets you create a new playlist and shows you all the playlists you already created.  You also have the option to rename, delete, change the image, and publish the playlists.

@@ -2,8 +2,6 @@
 
 Promotions let you create token gated mints, free claims, discounts, rare mints, and anything else you can think of.
 
-<figure><img src="../../../.gitbook/assets/Screenshot 2025-07-19 at 3.28.39 AM.png" alt=""><figcaption></figcaption></figure>
-
 ## Promos Tab
 
 In the Promos tab you can see all the active promotions for your contract.  You can see the requirements and reward for every promo.

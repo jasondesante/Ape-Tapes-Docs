@@ -7,8 +7,6 @@ Every playlist needs a good picture.  There are 4 options you can choose from wh
 * Generate Collage
 * Upload Image
 
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-13 at 12.15.34 AM.png" alt=""><figcaption><p>The 4 main options when picking a playlist image</p></figcaption></figure>
-
 ### Pick An Image
 
 Choosing Pick An Image gives you a few sets of images to choose from to pick a playlist image.  Those collections are:
@@ -29,15 +27,9 @@ The **Select from Library** button opens the file picker with image grouping ena
 
 You can generate a clean or dirty collage that is made up of the artwork for the various songs in the playlist. The more tracks the more images.  Once a collage is generated it's uploaded to Arweave, and then set.&#x20;
 
-![](<../../.gitbook/assets/Screenshot 2025-07-13 at 12.18.11 AM.png>)
-
 A clean collage looks like all the artwork is neatly placed on a grid. Example below:
 
-![](../../.gitbook/assets/2f084fc1-914b-4d54-ac2a-8ff3bbcfd949.jpeg)
-
 A dirty collage looks like all the artwork is scattered on top of each other. Example below:
-
-![](../../.gitbook/assets/dcd383e5-9565-4d00-9d95-5a774aaf532b.jpeg)
 
 ### Upload Image
 

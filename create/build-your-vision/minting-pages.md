@@ -47,16 +47,12 @@ Sometimes you need a solid foundation. Use this as your jumping-off point for mo
 
 {% embed url="https://websim.com/@dawnshadow37236020/public-tokens-viewer-2/3" %}
 
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-30 at 11.48.49 PM.png" alt=""><figcaption></figcaption></figure>
-
 ***
 
 **Windows 95 Style**\
 Nostalgia meets NFTs.
 
 {% embed url="https://websim.com/@dawnshadow37236020/public-tokens-viewer/13" %}
-
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-31 at 12.14.22 AM.png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -65,16 +61,12 @@ Green cascading code, dramatic reveals. Your tokens have never felt more cyberpu
 
 {% embed url="https://websim.com/@dawnshadow37236020/public-tokens-viewer-2/41" %}
 
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-31 at 1.37.22 AM.png" alt=""><figcaption></figcaption></figure>
-
 ***
 
 **3D Gallery With ThreeJS**\
 Step into an actual art gallery where your tokens hang on virtual walls. Walk around, listen to tracks, and mint copies like you're collecting masterpieces in a museum. This isn't just a webpage—it's an experience.
 
 {% embed url="https://websim.com/@dawnshadow37236020/public-tokens-viewer-2/36" %}
-
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-31 at 1.39.11 AM.png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -83,8 +75,6 @@ POW! BOOM! Your mints come alive with comic book energy. Every transaction feels
 
 {% embed url="https://websim.com/@dawnshadow37236020/public-tokens-viewer-2/44" %}
 
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-31 at 2.17.33 AM.png" alt=""><figcaption></figcaption></figure>
-
 ***
 
 **Underground Vibes**\
@@ -92,16 +82,12 @@ Raw, gritty, authentic. For when your music needs a minting experience that matc
 
 {% embed url="https://websim.com/@dawnshadow37236020/public-tokens-viewer-2/4" %}
 
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-30 at 10.53.08 PM.png" alt=""><figcaption></figcaption></figure>
-
 ***
 
 **Sleek Aesthetics**\
 Clean lines, smooth animations, premium feel. When you want your minting page to feel as polished as your music.
 
 {% embed url="https://websim.com/@dawnshadow37236020/public-tokens-viewer-2/17" %}
-
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-30 at 11.51.22 PM.png" alt=""><figcaption></figcaption></figure>
 
 ***
 

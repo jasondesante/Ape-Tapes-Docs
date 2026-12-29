@@ -28,8 +28,6 @@ When a token is staked, it lights up.  This lets you quickly see which tokens in
 
 When you click the staking button a window pops up that shows something like this:
 
-<figure><img src="../../.gitbook/assets/Screenshot 2024-07-09 at 11.01.07 PM.png" alt=""><figcaption></figcaption></figure>
-
 In this window you can see the staking status of the token.&#x20;
 
 * Red - Staking Disabled

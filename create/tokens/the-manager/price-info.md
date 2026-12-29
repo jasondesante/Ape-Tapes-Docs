@@ -2,8 +2,6 @@
 
 The Price tab in The Manager page has all the price info for the contract.
 
-<figure><img src="../../../.gitbook/assets/Screenshot 2025-07-19 at 12.42.14 AM.png" alt=""><figcaption></figcaption></figure>
-
 ## Balance
 
 You can view the balance of the contract.  You can also withdraw the ETH balance to your wallet as the owner. Note ERC-20 tokens always get sent directly to the wallet and don't accumulate in a balance in the contract.

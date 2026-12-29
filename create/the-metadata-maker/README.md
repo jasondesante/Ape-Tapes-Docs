@@ -1,7 +1,5 @@
 # The Metadata Maker
 
-<figure><img src="../../.gitbook/assets/Screenshot 2025-07-14 at 4.12.30 AM.png" alt=""><figcaption></figcaption></figure>
-
 There are three tools in the Metadata Maker:
 
 * [Song Maker](song-metadata.md) - Create a piece for each track. Easily upgrade audio into thicc metadata.
