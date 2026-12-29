@@ -10,7 +10,7 @@ description: Snapshots, Arweave manifests, and SART backups in; .json, .fpack, m
 
 ### Snapsharts
 
-Paste a transaction id/URL or drop the file (`.json` or compressed `.fpack`). You get a preview - file and folder counts, a dedupe report - and the choice: land it as its own drive, graft the tree into an existing drive as one undoable step, or file just the files into Unsorted. Sizes, types, upload dates, and tags travel inside the snapshot, so rows arrive complete with no extra lookups.
+Paste a transaction id/URL or drop the file (`.json` or compressed `.fpack`). You get a preview - file and folder counts, a dedupe report - before anything lands. Sizes, types, upload dates, and tags travel inside the snapshot, so rows arrive complete with no extra lookups.
 
 ### Arweave Manifests
 
