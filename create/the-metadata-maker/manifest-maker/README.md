@@ -52,7 +52,7 @@ Now the metadata for your collection is uploaded into one folder. You have some 
 
 * **Update Collection** - You can go straight to The Contract Manager to update your collection.
 * **View Manifest** - View the index of your new folder to see the list of files and their paths.
-* **Library** - Goes to the Arweave Uploads Page. Notice how uploaded local metadata files now say "uploaded", letting you know they're safe to delete.
+* **Library** - Goes to Foldars. Notice how uploaded local metadata files now say "uploaded", letting you know they're safe to delete.
 
 It's recommended to download and bookmark the index and manifest url.
 

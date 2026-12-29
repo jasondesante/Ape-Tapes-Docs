@@ -60,7 +60,6 @@
   * [Audio Uploader](create/files/audio-uploader/README.md)
     * [Audio Tags](create/files/audio-uploader/audio-tags.md)
     * [Uploading Audio](create/files/audio-uploader/uploading-audio.md)
-  * [Arweave Uploads Page](create/files/arweave-uploads-page.md)
   * [File Picker](create/files/file-picker.md)
   * [Foldars — The File Browser](create/files/foldars/README.md)
     * [Drives And Folders](create/files/foldars/drives-and-folders.md)

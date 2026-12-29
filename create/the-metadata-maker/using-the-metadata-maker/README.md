@@ -54,7 +54,7 @@ Once the files are uploaded, you'll see "Metadata Created Successfully".
 
 You'll then see two download buttons, one to download every rarity in a zip, "Download All Metadata", and the other to download the raw metadata, which has every rarity in one file. The raw file is there to recover as a save state when updating the metadata later.&#x20;
 
-The "View in Library" button goes to the Arweave Uploads Page where you can see the local metadata files you just created and choose to keep upgrading, upload, or go to The Manifest Maker and create a folder for your collection.
+The "View in Library" button goes to Foldars, where you can see the local metadata files you just created and choose to keep upgrading, upload, or go to The Manifest Maker and create a folder for your collection.
 
 <figure><img src="../../../.gitbook/assets/Screenshot 2025-07-16 at 11.08.08 PM.png" alt=""><figcaption></figcaption></figure>
 
